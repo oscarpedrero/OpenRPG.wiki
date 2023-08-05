@@ -19,7 +19,18 @@
 > Start your server and wait for a moment until everything necessary is installed on your server.
 
 ### Installation of BloodStone and VampireCommandFramework
+> Once you have downloaded BloodStone and VampireCommandFramework, follow these steps:
 
+1. Extract the contents of both .zip files.
+2. Copy the **"VampireCommandFramework.dll"** and **"Bloodstone.dll"** files.
+3. Open your FTP software and navigate to the **"BepInEx"** folder.
+4. Inside the **"BepInEx"** folder, locate the **"plugins"** subfolder.
+5. Paste the two copied .dll files into the **"plugins"** folder.
+6. Start your server to allow the necessary installations to take place.
+```
+Note:
+Please note that these instructions assume that you have already completed the [installation of BepInEx]() as mentioned in the previous section. Ensure that you have the required permissions to modify files on your server before proceeding with the installation process.
+```
 
 
 # How to configure OpenRPG
