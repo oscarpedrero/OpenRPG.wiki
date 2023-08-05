@@ -376,7 +376,7 @@ Mastery will decay by this amount for every decay tick. (1 -> 0.001%)
 |`.unban` |  `.uban `   | `<PlayerName>` | NO APPLY  |  `.uban <PlayerName>` | Unban the specified player. |  Yes                 |
 |`.experience log` |  `.xp l `   | `<True|False>` | NO APPLY  |  `.xp log <True|False>` | Toggle the exp gain notification. |  Yes                 |
 |`.experience set` |  `.xp s `   | `<PlayerName> <Value>` | NO APPLY  |  `.xp set <PlayerName> <Value>` | Sets the specified players current xp to a specific value. |  Yes                 |
-|`.experience` |  `.xp `   | NO APPLY | NO APPLY  |  `.xp` | Shows your currect experience and progression to next level" |  No                 |
+|`.experience` |  `.xp i`   | NO APPLY | NO APPLY  |  `.xp i` | Shows your currect experience and progression to next level" |  No                 |
 |`.godmode` |  `.gm `   | NO APPLY | NO APPLY  |  `.gm` | Toggles god mode. |  Yes                 |
 |`.health` |  `.h `   | `<percentage>` | `[<PlayerName>]` |  `.h <percentage> [<PlayerName>]` | Sets your current Health or a specific player. |  Yes                 |
 |`.heat` |  `.heat `   |  NO APPLY | NO APPLY |  `.heat` | Shows your current wanted level. |  No                 |
