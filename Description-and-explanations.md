@@ -371,7 +371,7 @@ Mastery will decay by this amount for every decay tick. (1 -> 0.001%)
 |----------------|-------------------------------|---------------|----------------------|----------------------|-------------------------------------|------------------------------------------------------|
 |`.autorespawn` |  `.aresp`   | NO APPLY | `<PlayerName>`  |  `.autorespawn [<PlayerName>] ` | Toggle auto respawn on the same position on death |  No, Only if PlayerName is specified                   |
 |`.ban info` |  `.ban info`   | `<PlayerName>` | NO APPLY  |  `.ban info <PlayerName> ` | Check the status of specified player |  No                |
-|`.ban` |  `.ban `   | `<PlayerName> <days> <"<reason><"` | NO APPLY  |  `.ban <PlayerName> <playername> <days> "<reason>"` | Ban a player, 0 days is permanent. |  Yes                 |
+|`.ban player` |  `.ban p`   | `<PlayerName> <days> <"<reason><"` | NO APPLY  |  `.ban p <PlayerName> <playername> <days> "<reason>"` | Ban a player, 0 days is permanent. |  Yes                 |
 |`.unban` |  `.uban `   | `<PlayerName>` | NO APPLY  |  `.uban <PlayerName>` | Unban the specified player. |  Yes                 |
 |`.unban` |  `.uban `   | `<PlayerName>` | NO APPLY  |  `.uban <PlayerName>` | Unban the specified player. |  Yes                 |
 |`.experience log` |  `.xp l `   | `<True|False>` | NO APPLY  |  `.xp log <True|False>` | Toggle the exp gain notification. |  Yes                 |
