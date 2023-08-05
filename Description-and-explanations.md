@@ -389,7 +389,7 @@ Mastery will decay by this amount for every decay tick. (1 -> 0.001%)
 |`.mastery set` |  `.m s `   | `<type> <value>` | `<PlayerName>`  |  `.mast set <type> <value> [<PlayerName>]` | Mastery setting for yourself or a specific player by type. The types are sword, spear, crossbow, slashers, scythe, fishingpole, mace or axes |  Yes                 |
 |`.ping` |  `.ping`   | NO APPLY | NO APPLY  |  `.ping` | Shows your latency. |  No                 |
 |`.playerinfo` |  `.pi`   | NO APPLY | `<PlayerName>`   |  `.pinfo [<PlayerName>]` | Display your or another the player information details. |  No                 |
-|`.powerup` |  `.pu`   | `<PlayerName> <add|remove> <max hp> <p.atk> <s.atk> <p.def> <s.def>` | NO APPLY   |  `.pu <PlayerName> <add|remove> <max hp> <p.atk> <s.atk> <p.def> <s.def>` | Buff specified player with the specified value. |  Yes                 |
+|`.powerup` |  `.pu`   | `<PlayerName> <add/remove> <max hp> <p.atk> <s.atk> <p.def> <s.def>` | NO APPLY   |  `.pu <PlayerName> <add/remove> <max hp> <p.atk> <s.atk> <p.def> <s.def>` | Buff specified player with the specified value. |  Yes                 |
 |`.punish` |  `.punish`   | `<PlayerName>` | `<remove(True/False>`   |  `.punish <PlayerName> [<remove(True/False>]` | Manually punish someone or lift their debuff. |  Yes                 |
 |`.pvp` |  `.pvp`   | `<PlayerName>` | `<on>|<off>|<top> <PlayerName>`   |  `.pvp [<on>|<off>|<top> <PlayerName>]` | Display your PvP statistics or toggle PvP/Castle Siege state. |  No, Only if PlayerName is specified                 |
 |`.save` |  `.sv`   | NO APPLY | `"<Name>"`   |  `.sv ["<name>"]` | Force the server to save the game as well as write OpenRPG DB to a json file.   | Yes              |
