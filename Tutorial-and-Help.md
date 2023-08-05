@@ -33,7 +33,7 @@ To use the OpenRPG mod on your server, you need to download and install the foll
 6. Start your server to allow the necessary installations to take place.
 
 > Note:
-> Please make sure you have already completed the [installation of BepInEx](https://github.com/oscarpedrero/OpenRPG/wiki/Tutorial-and-Help#installation-of-bepinex) as mentioned in the previous section.
+> Please make sure you have already completed the [installation of BepInEx](https://github.com/oscarpedrero/OpenRPG/wiki/Tutorial-and-Help#how-to-install-openrpg) as mentioned in the previous section.
 > Ensure that you have the required permissions to modify files on your server before proceeding with the installation process.
 
 # How to configure OpenRPG
