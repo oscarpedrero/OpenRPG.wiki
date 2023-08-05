@@ -374,7 +374,7 @@ Mastery will decay by this amount for every decay tick. (1 -> 0.001%)
 |`.ban player` |  `.ban p`   | `<PlayerName> <days> <"<reason><"` | NO APPLY  |  `.ban p <PlayerName> <playername> <days> "<reason>"` | Ban a player, 0 days is permanent. |  Yes                 |
 |`.unban` |  `.uban `   | `<PlayerName>` | NO APPLY  |  `.uban <PlayerName>` | Unban the specified player. |  Yes                 |
 |`.unban` |  `.uban `   | `<PlayerName>` | NO APPLY  |  `.uban <PlayerName>` | Unban the specified player. |  Yes                 |
-|`.experience log` |  `.xp l `   | `<True|False>` | NO APPLY  |  `.xp log <True|False>` | Toggle the exp gain notification. |  Yes                 |
+|`.experience log` |  `.xp l `   | `<True/False>` | NO APPLY  |  `.xp log <True/False>` | Toggle the exp gain notification. |  Yes                 |
 |`.experience set` |  `.xp s `   | `<PlayerName> <Value>` | NO APPLY  |  `.xp set <PlayerName> <Value>` | Sets the specified players current xp to a specific value. |  Yes                 |
 |`.experience` |  `.xp i`   | NO APPLY | NO APPLY  |  `.xp i` | Shows your currect experience and progression to next level" |  No                 |
 |`.godmode` |  `.gm `   | NO APPLY | NO APPLY  |  `.gm` | Toggles god mode. |  Yes                 |
@@ -385,7 +385,7 @@ Mastery will decay by this amount for every decay tick. (1 -> 0.001%)
 |`.kick` |  `.kick`   |  `<PlayerName>` | NO APPLY |  `.kick <PlayerName>` | Kick the specified player out of the server. |  Yes                 |
 |`.kit` |  `.kit`   |  `<Name>` | NO APPLY |  `.kit <Name>` | Gives you a previously specified set of items. |  Through configuration                 |
 |`.mastery` |  `.m`   |  NO APPLY | NO APPLY |  `.mast` | Display your current mastery progression. |  No                |
-|`.mastery log` |  `.m l `   | `<True|False>` | NO APPLY  |  `.mast log <True|False>` | Toggle the mastery gain notification. |  Yes                 |
+|`.mastery log` |  `.m l `   | `<True/False>` | NO APPLY  |  `.mast log <True/False>` | Toggle the mastery gain notification. |  Yes                 |
 |`.mastery set` |  `.m s `   | `<type> <value>` | `<PlayerName>`  |  `.mast set <type> <value> [<PlayerName>]` | Mastery setting for yourself or a specific player by type. The types are sword, spear, crossbow, slashers, scythe, fishingpole, mace or axes |  Yes                 |
 |`.ping` |  `.ping`   | NO APPLY | NO APPLY  |  `.ping` | Shows your latency. |  No                 |
 |`.playerinfo` |  `.pi`   | NO APPLY | `<PlayerName>`   |  `.pinfo [<PlayerName>]` | Display your or another the player information details. |  No                 |
