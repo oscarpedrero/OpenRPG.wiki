@@ -36,7 +36,27 @@ To use the OpenRPG mod on your server, you need to download and install the foll
 > Please make sure you have already completed the [installation of BepInEx](https://github.com/oscarpedrero/OpenRPG/wiki/Tutorial-and-Help#how-to-install-openrpg) as mentioned in the previous section.
 > Ensure that you have the required permissions to modify files on your server before proceeding with the installation process.
 
+```
+Great, you have now fulfilled all prerequisites for the OpenRPG mod! *Thumbs Up*
+```
+
+### Installation of OpenRPG
+
+1. Now, download the OpenRPG mod and extract the .zip file.
+2. Copy the **"OpenRPG.dll"** file that you obtained after extracting the files.
+3. Open your FTP software and navigate back to the **"BepInEx"** folder on your server.
+4. Inside the **"BepInEx"** folder, locate the **"plugins"** subfolder.
+5. Paste the **"OpenRPG.dll"** file into the **"plugins"** folder.
+6. Start your server again and wait for all the necessary data to be created.
+7. Stop the server and navigate to the **"BepInEx"** folder, then go to **"config"**.
+8. Here, you can now customize all your mods individually.
+
+```
+Congratulations, you have now done everything to use the OpenRPG mod! *Thumbs Up*
+```
+
 # How to configure OpenRPG
 
-> Configuration steps may vary depending on the mod and the specific server setup. It is recommended to refer to the official documentation or support channels for OpenRPG to find detailed instructions on how to configure the mod for your server.
-> For further assistance and help with OpenRPG configuration, you can visit the [OpenRPG wiki](https://github.com/oscarpedrero/OpenRPG/wiki) or join the [V Rising Mod Community Discord](https://discord.gg/vrisingmods) for support and discussions.
+Configuration steps may vary depending on the mod and the specific server setup. It is recommended to refer to the official documentation or support channels for OpenRPG to find detailed instructions on how to configure the mod for your server.
+
+For further assistance and help with OpenRPG configuration, you can visit the [OpenRPG wiki](https://github.com/oscarpedrero/OpenRPG/wiki) or join the [V Rising Mod Community Discord](https://discord.gg/vrisingmods) for support and discussions.
