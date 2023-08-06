@@ -16,7 +16,7 @@ To use the OpenRPG mod on your server, you need to download and install the foll
 > and is required to implement Chat Commands.
 
 4. OpenRPGAPI
-> This is the heart of the [OpenRPG Mod](https://github.com/oscarpedrero/OpenRPG). An API and database that forms the basis of all OpenRPG mods and Add on's!
+> This is the heart of the [OpenRPG Mod](https://github.com/oscarpedrero/OpenRPG). An API and database that forms the foundation of all OpenRPG mods and Add on's!
 
 ### Installation of BepInEx
 
