@@ -15,6 +15,9 @@ To use the OpenRPG mod on your server, you need to download and install the foll
 > This is the Command Framework from the [V Rising Mod Community](https://discord.gg/vrisingmods)
 > and is required to implement Chat Commands.
 
+4. OpenRPGAPI
+> This is the heart of the OpenRPG Mods. An API and database that forms the basis of all OpenRPG mods!
+
 ### Installation of BepInEx
 
 1. Once you have downloaded BepInEx, extract the contents of the BepInEx-BepInExPack_V_Rising.zip file.
