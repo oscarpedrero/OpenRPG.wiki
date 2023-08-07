@@ -1,7 +1,7 @@
 # OpenRPG Description and Explanations
 
-## Server-Exclusive RPG Mod
-An exclusive mod designed for server use, focusing on enhancing RPG systems and integrating chat commands.
+## Server-Exclusive Mod
+An exclusive mod designed for server use and integrating chat commands.
 
 ## Experience System Enhancement
 Replace the VRising Gear Level system with a traditional RPG experience system. This new system facilitates experience sharing among clan members.
