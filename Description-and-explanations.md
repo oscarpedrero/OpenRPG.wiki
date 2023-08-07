@@ -3,10 +3,10 @@
 ## Server-Exclusive Mod
 An exclusive mod designed for server use and integrating chat commands.
 
-## Experience System Enhancement
+## Experience System 
 Replace the VRising Gear Level system with a traditional RPG experience system. This new system facilitates experience sharing among clan members.
 
-## Mastery System Evolution
+## Mastery System 
 - **Weapon Mastery**
   - Gain progressive stat bonuses by mastering weapons.
   - Mastery increases through creature kills and combat, up to 60 seconds (0.001% per second).
@@ -15,7 +15,7 @@ Replace the VRising Gear Level system with a traditional RPG experience system. 
   - Mastery gradually decays during offline periods, even when the server is offline.
   - Decay accumulates per minute of offline time for vampires, ensuring balanced gameplay.
 
-## Ambush System Introduction
+## Ambush System 
 - **Ambush Wanted Level**
   - NPC kills contribute to a wanted level.
   - Higher wanted levels summon tougher ambusher squads.
@@ -25,7 +25,7 @@ Replace the VRising Gear Level system with a traditional RPG experience system. 
 > - Ambush only occurs during combat.
 > - All spawned mobs are assigned to Faction_VampireHunters for World Dynamics.
 
-## PvP System Enhancement
+## PvP System 
 - **Configurable PvP Announcements**
   - Serverwide announcements for PvP kills.
 - **Toggle PvP Mode**
@@ -37,7 +37,7 @@ Replace the VRising Gear Level system with a traditional RPG experience system. 
   - Built-in anti-cheese mechanisms prevent exploiting.
   - Punishment applies debuffs, reducing combat efficiency.
 
-## Honor System Integration
+## Honor System 
 - **Neutral Honor Rank**
   - All vampires start with neutral honor.
   - Killing vampires with different honor ranks affects points.
@@ -48,13 +48,13 @@ Replace the VRising Gear Level system with a traditional RPG experience system. 
 > Honor title prefix updates are not automatic in chat messages.
 > Other interactions like building ownership update automatically.
 
-## Hostility Mode Introduction
+## Hostility Mode 
 - **[ON] = Aggressive**
   - Can damage any player without reputation loss upon death.
 - **[OFF] = Passive**
   - Cannot damage players with positive reputation.
 
-## Castle Siege Mechanics
+## Castle Siege 
 - **[ON] = Siegable**
   - Player castles become vulnerable during sieges.
   - Aggressive state is enforced during siege times.
@@ -68,7 +68,7 @@ Replace the VRising Gear Level system with a traditional RPG experience system. 
 ## Honor Titles and Bonuses
 A table depicting honor titles, requirements, rewards, and bonuses.
 
-## World Dynamics Overview
+## World Dynamics 
 Factions in the world grow stronger over in-game days.
 Regularly eliminating faction mobs weakens or prevents faction growth.
 Admins can manually configure faction strength, stat bonuses, and growth details.
