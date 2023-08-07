@@ -1,4 +1,4 @@
-# OpenRPG Description and Explanations
+# Description and Explanations
 
 ## Server-Exclusive Mod
 An exclusive mod designed for server use and integrating chat commands.
