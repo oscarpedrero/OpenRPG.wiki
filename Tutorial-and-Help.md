@@ -23,7 +23,7 @@ To use the OpenRPG mod on your server, you need to download and install the foll
 1. Once you have downloaded BepInEx, extract the contents of the BepInEx-BepInExPack_V_Rising.zip file.
 2. You should now have a folder named **"BepInExPack_V_Rising"**.
 3. Open the folder and copy all the files inside it.
-4. Add these files to your server using FTP (File Transfer Protocol).
+4. Add these files to your server using FTP (File Transfer Protocol).   *E.g. [FileZilla](https://filezilla-project.org/download.php?type=client)*
 5. Start your server and wait for a moment until everything necessary is installed.
 
 ### Installation of BloodStone and VampireCommandFramework
