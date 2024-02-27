@@ -8,4 +8,4 @@ In the realm of modifications, there are no limits - only endless opportunities 
 
 
 
-Kind regards, your [@Trodi](https://github.com/oscarpedrero) and [@JosiUwU](https://discord.gg/iron-fist-rpg)
+Kind regards, your [@Trodi](https://github.com/oscarpedrero), [@JosiUwU](https://discord.gg/UcQmfmQkW6) and [@SynovA](https://discord.gg/UcQmfmQkW6)
